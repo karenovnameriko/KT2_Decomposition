@@ -1,0 +1,14 @@
+# .NET
+**/bin/
+**/obj/
+
+# Rider / IDE
+**/.idea/
+.vs/
+
+# macOS
+.DS_Store
+
+# User-specific files
+*.user
+*.suo
